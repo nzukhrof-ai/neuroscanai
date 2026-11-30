@@ -20,10 +20,9 @@ MRI -> cleaning -> tracing model (U-Net) -> square crop around the outline -> na
 | 3D tracing and naming, knowledge base, LLM report writer, facts card, verifier, comparison, PDF | Planned (Sprints 8 to 17) |
 
 ## Repository layout
-- `notebooks/01_stage1_2d_classification_and_tracing.ipynb` - the Stage 1 (2D) work, run in Google Colab
-- `src/` - code moved out of the notebook as the project grows
-- `docs/` - Phase documents and diagrams
+- `01_stage1_2d_classification_and_tracing.ipynb` - the Stage 1 (2D) work, run in Google Colab
 - `data/` - dataset instructions (data is not committed)
+- `src/` and `docs/` will be added when code and diagrams are committed
 
 ## Workflow
 One branch per user story (for example `feature/US-17-3d-tracing`), small commits that name the story (`feat: US-17 add 3D tracing training script`), a pull request reviewed by another member, then merge to `main`. The task board is Jira, project NUER.
