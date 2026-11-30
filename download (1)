@@ -1,0 +1,11 @@
+# data and model weights stay out of Git (large, and the datasets have their own licences)
+data/*
+!data/README.md
+*.npz
+*.pt
+*.pth
+*.zip
+*.mat
+__pycache__/
+.ipynb_checkpoints/
+.env
